@@ -1,6 +1,6 @@
 # dsh-subagent-output-sanitizer
 
-Version 0.1.5 requires DSH 0.2.1-rc.3 or a compatible host. See [compatibility details](docs/dsh-0.2-compatibility.md).
+Version 0.1.6 also supports DSH 0.3.0-rc.2. See [DSH 0.2 compatibility](docs/dsh-0.2-compatibility.md) for the earlier host line.
 
 清理子代理消息中的孤立工具块。
 
@@ -27,7 +27,7 @@ npm test
 npm pack --dry-run
 ```
 
-Run the source-based rc.3 lifecycle check with `DSH_SOURCE_ROOT=<checkout> node --test tests/session-lifecycle.rc3.integration.mjs`. It covers the real SessionStore announcement, exact surface query, durable replacement and repeated creation notification.
+Set `DSH_SOURCE_ROOT` to the tested Core source checkout and run `node --test tests/session-lifecycle.rc2.integration.mjs`. It exercises RC.2 Session announcement, the exact surface query, one replacement event and repeated creation notifications.
 
 ## 许可证
 

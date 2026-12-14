@@ -1,6 +1,6 @@
 {
   "name": "dsh-subagent-output-sanitizer",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
@@ -42,6 +42,6 @@
     "esbuild": "0.25.12"
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh-session-query": ">=0.2.1-rc.3 <0.3.0"
+    "@deepseek-ai/dsh-session-query": ">=0.2.1-rc.3 <0.3.0 || 0.3.0-rc.2"
   }
 }
